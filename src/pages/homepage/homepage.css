@@ -1,0 +1,36 @@
+.home-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.home-page .hello .hi-text,
+.home-page .hello .dynamic-text,
+.home-page .hello .paragraph-text {
+  margin: 20px;
+}
+
+.home-page .hello .hi-text .hi,
+.home-page .hello .hi-text .I,
+.home-page .hello .dynamic-text,
+.home-page .hello .hi-text .siddharth {
+  font-size: xx-large;
+  font-weight: bold;
+}
+
+.home-page .hello .hi-text .hi {
+  color: var(--themecol);
+}
+
+.home-page .image-content .me {
+  width: 15rem;
+  height: 15rem;
+}
+
+* {
+  font-family: "Poppins", sans-serif;
+  font-size: 1.05rem;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box !important;
+}

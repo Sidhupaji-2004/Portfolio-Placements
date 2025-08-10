@@ -1,0 +1,69 @@
+.contact {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 30px;
+}
+
+* {
+  font-family: "Poppins", sans-serif;
+  font-size: 1.05rem;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box !important;
+}
+
+.bigheading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 1.3rem;
+}
+
+.bigheading > * {
+  line-height: 0.5rem;
+  font-size: 5rem;
+  font-weight: 900;
+}
+
+.social-icons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem 2rem;
+}
+
+.social-icon:hover {
+  color: #fff;
+}
+
+.social-icon {
+  color: var(--themecol);
+  transition: all 0.4s;
+}
+
+.social-icons a {
+  transition: all 0.2s ease;
+}
+
+.social-icons a:hover {
+  transform: scale(1.15) rotate(20deg);
+}
+
+@media screen and (max-width: 540px) {
+  .bigheading > * {
+    font-size: 3rem;
+  }
+
+  .social-icons {
+    gap: 1rem;
+  }
+}
+
+.contact .desc {
+  position: relative;
+  text-align: center;
+  margin-top: 1.5rem;
+  width: min(70ch, 100%);
+}

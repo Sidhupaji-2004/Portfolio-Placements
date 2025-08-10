@@ -1,0 +1,33 @@
+* {
+  font-family: "Poppins";
+  font-size: xx-large;
+  color: var(--themecol);
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box !important;
+}
+
+.dynamic-txts {
+  font-size: xx-large;
+  font-weight: 400;
+  width: 100%;
+}
+
+.dynamic-txts::after {
+  content: "";
+  position: absolute;
+  width: 2px;
+  height: 50%;
+  background-color: var(--themecol);
+  animation: blinking 1s steps(1) infinite;
+}
+
+@keyframes blinking {
+  0%,
+  100% {
+    opacity: 0;
+  }
+  50% {
+    opacity: 1;
+  }
+}

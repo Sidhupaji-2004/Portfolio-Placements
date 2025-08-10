@@ -1,0 +1,117 @@
+@import "tailwindcss";
+
+*,
+* ::before,
+* ::after {
+  box-sizing: border-box !important;
+  margin: 0;
+  padding: 0;
+  --themecol: #35d8e3;
+}
+
+body {
+  background-color: #131313;
+  overflow-x: hidden;
+  height: 100vh;
+}
+
+::selection {
+  color: #131313;
+  background-color: var(--themecol);
+}
+
+.root-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.heading > * {
+  line-height: 1em;
+}
+
+.sections {
+  padding: 5rem;
+  max-width: 1150px;
+}
+
+@media screen and (max-width: 700px) {
+  .sections {
+    padding: 7.2rem 2.4rem;
+  }
+}
+
+@media screen and (max-width: 540px) {
+  .heading * {
+    font-size: 2.5rem;
+  }
+}
+
+@media screen and (max-width: 430px) {
+  .sections {
+    padding: 4rem 1rem;
+  }
+
+  .heading {
+    display: block;
+  }
+}
+
+#root {
+  display: grid;
+  grid-template-columns: 60px 1fr;
+} /* jhamela */
+
+.hiderx {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background-color: var(--themecol);
+  z-index: 1;
+  transform-origin: right;
+  transition: all 1s ease-in-out;
+  backdrop-filter: blur(2px);
+}
+
+.experience,
+.cp-card,
+.project-card {
+  transition: all 0.2s ease-out;
+}
+
+.experience:hover,
+.cp-card:hover,
+.project-card:hover {
+  transform: scale(1.03);
+}
+
+@keyframes rotating {
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+*::-webkit-scrollbar {
+  width: 5px;
+  background-color: #303030;
+}
+
+*::-webkit-scrollbar-thumb {
+  width: 5px !important;
+  border-radius: 10px;
+  background: var(--themecol);
+}
+
+.activate {
+  color: #fff;
+  transform: scale(2.3) !important;
+}
+
+.code {
+  font-family: "Fira Code", monospace;
+  font-size: 1rem;
+  background-color: #434340;
+  border-radius: 7px;
+  padding: 0.3rem;
+  font-weight: 500;
+}

@@ -1,0 +1,91 @@
+* {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box !important;
+}
+
+.cp-card {
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  flex-direction: column;
+  padding: 1rem;
+  background-color: #1b1a1a;
+  border-radius: 10px;
+  width: 31%;
+  height: 15rem;
+  position: relative;
+}
+
+.cp-card > div {
+  text-align: center;
+}
+
+.website span {
+  color: #fff;
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.website {
+  position: relative;
+}
+
+.cp-link {
+  text-decoration: none;
+  font-size: inherit;
+  font-weight: inherit;
+  cursor: pointer;
+}
+
+.website svg {
+  width: 2em;
+  height: 2em;
+  position: relative;
+  top: 0.2rem;
+}
+
+.byline {
+  position: relative;
+}
+.rating {
+  color: var(--themecol);
+  font-size: x-large;
+  font-weight: 700;
+}
+
+.more-stats {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  position: relative;
+  /* top: -1rem; */
+}
+
+.rating > .byline {
+  margin-top: 10px;
+  position: relative;
+  top: -1rem;
+  color: #fff;
+  font-weight: 300;
+  font-size: 1.3rem;
+}
+
+.contests div,
+.problems div {
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: var(--themecol);
+}
+
+.contests .byline,
+.problems .byline {
+  margin-top: 10px;
+  font-size: 1rem;
+  font-weight: 300;
+  color: #fff;
+  position: relative;
+  top: -1rem;
+}

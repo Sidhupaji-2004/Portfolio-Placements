@@ -1,0 +1,78 @@
+.about-me {
+  gap: 2rem;
+}
+
+* {
+  font-family: "Poppins";
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box !important;
+}
+
+.about-content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 3rem 0rem;
+}
+
+.heading * {
+  font-size: 3.5rem;
+  font-weight: 800;
+}
+
+.about-content p {
+  padding-top: 1rem;
+  font-weight: 300;
+}
+
+.tech-stack {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.tech-stack .heading * {
+  font-size: 2rem;
+  text-align: center;
+}
+
+.about-desc p {
+  width: 60ch;
+  font-weight: 200;
+}
+
+.tech-list {
+  width: 100%;
+  display: flex;
+  margin-top: 1rem;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+.tech {
+  width: 4rem;
+  height: 4rem;
+}
+
+.tech {
+  transform: rotate(0deg) scale(0.9);
+  transition: all 1s ease-out;
+}
+
+.tech:hover {
+  transform: rotate(359deg);
+}
+
+@media screen and (max-width: 1200px) {
+  .about-content {
+    flex-direction: column;
+  }
+
+  .about-desc p {
+    width: 100%;
+  }
+}

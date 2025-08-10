@@ -1,0 +1,14 @@
+.exp-list {
+  margin-top: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+* {
+  font-family: "Poppins", sans-serif;
+  font-size: 1.05rem;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box !important;
+}

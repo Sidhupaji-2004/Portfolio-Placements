@@ -1,0 +1,19 @@
+* {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box !important;
+}
+
+.wrapper {
+  display: flex;
+  justify-content: start;
+  align-items: start;
+  flex-direction: column;
+}
+
+.static-txt {
+  font-family: "Poppins";
+  font-size: xx-large;
+  color: var(--themecol);
+}
