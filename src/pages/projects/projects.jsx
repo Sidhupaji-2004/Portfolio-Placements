@@ -4,7 +4,7 @@ import projWeather from '../../assets/proj-weather.png';
 import projTic from '../../assets/proj-tictactoe.png';
 import projPortfolio from '../../assets/proj-portfolio.png';
 import projGCSJ from '../../assets/proj-gcsj.png';
-import prepwise from '../../assets/prepwise.png';
+import prepwise from '../../assets/Prepwise.png';
 import projMultiAgent from '../../assets/adk-social-card.png'; // add your image here
 
 var multi_agent = "Multi-agent system using ADK, combining persistent state management with specialized agent delegation. The system remembers user context, routes queries to domain-specific agents, and provides personalized responses for scenarios like customer service in an online course platform.";
